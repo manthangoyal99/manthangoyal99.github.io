@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manthan Goyal</title>
+  <meta name="description" content="Manthan Goyal: Research Assistant at the HIRO Lab, IISc Bengaluru, working on robot learning, failure recovery and task planning for manipulation.">
+  <meta property="og:title" content="Manthan Goyal">
+  <meta property="og:description" content="Robot learning, failure recovery and task planning for manipulation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#">Manthan Goyal</a>
+    <nav>
+      <a href="#publications">Publications</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="assets/files/Manthan_Goyal_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============================ ABOUT ============================ -->
+  <section id="about" class="about">
+    <div class="about-photo">
+      <!-- Profile photo: replace assets/img/profile.jpg (square) to change it. -->
+      <img src="assets/img/profile.jpg" alt="Photo of Manthan Goyal"
+           onerror="this.onerror=null;this.src='assets/img/profile-placeholder.svg';">
+      <ul class="contact">
+        <li><a href="mailto:gmanthan2399@gmail.com">gmanthan2399@gmail.com</a></li>
+        <li><a href="https://github.com/manthangoyal99" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/manthangoyal99/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <!-- TODO: uncomment and add your Google Scholar URL once you have a profile
+        <li><a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">Google Scholar</a></li>
+        -->
+        <li><a href="assets/files/Manthan_Goyal_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+      </ul>
+    </div>
+
+    <div class="about-text">
+      <h1>Manthan Goyal</h1>
+      <p class="role">Research Assistant, HIRO Lab &middot; Indian Institute of Science (IISc), Bengaluru</p>
+
+      <p>
+        I am a Research Assistant in the HIRO Lab at IISc Bengaluru, working with
+        Prof. Ravi Prakash<!-- optional: wrap in a link to Prof. Prakash's page -->.
+        I study how robots can keep a task on track when the world does not match the model they were given:
+        recovering from task-level failures in multi-step manipulation, repairing symbolic plans
+        online when a precondition turns out to be missing, and avoiding unforeseen obstacles while
+        preserving as much of a demonstrated motion as possible.
+      </p>
+      <p>
+        Before this I spent three years at American Express building and validating credit and fraud risk
+        models, and an LLM-based system for triaging routine monitoring alerts that was adopted across teams. I hold a dual degree
+        (B.Tech + M.Tech) in Aerospace Engineering from IIT Bombay with a minor in Computer Science, where I
+        worked on reduced-order modelling of transonic flows with Prof. Aniruddha Sinha.
+      </p>
+      <p class="highlight">I am applying to PhD programs in robotics.</p>
+
+      <div class="interests">
+        <span>Learning from demonstration</span>
+        <span>Failure detection &amp; recovery</span>
+        <span>Neuro-symbolic task planning</span>
+        <span>Vision-language models for robotics</span>
+        <span>Safe, reactive manipulation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PUBLICATIONS ========================= -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="legend">
+      <span class="badge published">Published</span>
+      <span class="badge review">Under review</span>
+      <span class="badge prep">In preparation</span>
+    </p>
+
+    <!-- SMOOTH -->
+    <article class="pub">
+      <a class="pub-thumb" href="https://smoothopr.netlify.app/" target="_blank" rel="noopener">
+        <img src="assets/img/papers/smooth.jpg" alt="SMOOTH: a tea-making episode on the real robot where pouring fails and is repaired" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <h3>SMOOTH Operator: In-Place Symbolic Plan Repair via Continual Open-World Predicate and Operator Invention</h3>
+        <p class="authors"><b>Manthan Goyal</b>, A. Jain, Ravi Prakash</p>
+        <p class="venue"><span class="badge review">Under review</span> International Conference on Learning Representations (ICLR 2027)</p>
+        <p class="tldr">
+          When a plan stalls because the symbolic domain is missing a precondition, a VLM proposes rival
+          predicates as code, a digital twin tests them with counterfactual interventions, and the verified
+          fix is spliced in place rather than replanning from scratch. 89.3% success on compound failures
+          versus 46.5% for the strongest baseline, with less than half the VLM calls.
+        </p>
+        <p class="links">
+          <a href="https://smoothopr.netlify.app/" target="_blank" rel="noopener">Project page</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- SEAL -->
+    <article class="pub">
+      <div class="pub-thumb">
+        <img src="assets/img/papers/seal.jpg" alt="SEAL: a scooping task sequence and four ways to learn mode boundaries" loading="lazy">
+      </div>
+      <div class="pub-body">
+        <h3>SEAL: Safe, Efficient Active Learning of Task Grounding for Recovery in Multi-Step Manipulation</h3>
+        <p class="authors">A. R. Kurup, <b>Manthan Goyal</b>, Ravi Prakash</p>
+        <p class="venue"><span class="badge review">Under review</span> IEEE Transactions on Robot Learning (T-RL)</p>
+        <p class="tldr">
+          Learns which task mode the robot is in from a handful of safe, human-segmented demonstrations,
+          without ever inducing a failure. A Gaussian Process classifier's uncertainty decides where to ask
+          for more demonstrations, and its confidence gates mode switches at runtime. Matches
+          failure-driven grounding (0.82 vs. 0.80 mIoU) with 12 demonstrations instead of 1,000 perturbed
+          rollouts; validated on five tasks on a Franka FR3 and in a 10-participant user study.
+        </p>
+        <p class="links">
+          <span class="soon">Preprint coming soon</span>
+          <!-- TODO: add arXiv / video links when public -->
+        </p>
+      </div>
+    </article>
+
+    <!-- Close&Safe -->
+    <article class="pub">
+      <a class="pub-thumb" href="https://arxiv.org/abs/2611.26031" target="_blank" rel="noopener">
+        <img src="assets/img/papers/closesafe.jpg" alt="Close&amp;Safe: a Franka arm wiping a table, detouring around a jug and a hand" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <h3>Close&amp;Safe: Maximal Task Preservation for Redundant Manipulators via C-Space Boundary Detour</h3>
+        <p class="authors">Abhigyan Singh, <b>Manthan Goyal</b>, Fares Abu-Dakka, Ravi Prakash</p>
+        <p class="venue"><span class="badge review">Under review</span> IEEE International Conference on Robotics and Automation (ICRA)</p>
+        <p class="tldr">
+          When an unmodelled obstacle blocks part of a demonstrated wiping or scanning path, the arm keeps
+          the original path wherever it is still feasible (absorbing the obstacle with null-space motion
+          first) and detours only over the blocked segment, using a searched roadmap of the
+          configuration-space obstacle boundary. Highest task preservation of any collision-free method in
+          every simulated cleaning scene, and 73–78% of the task preserved on hardware.
+        </p>
+        <p class="links">
+          <a href="https://arxiv.org/abs/2611.26031" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://arxiv.org/pdf/2611.26031" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- RA-L (in preparation) -->
+    <article class="pub">
+      <div class="pub-thumb">
+        <!-- To add a figure: save it as assets/img/papers/ral.jpg -->
+        <img src="assets/img/papers/ral.jpg" alt="Whole-body diffeomorphic avoidance" loading="lazy"
+             onerror="this.onerror=null;this.src='assets/img/papers/placeholder.svg';">
+      </div>
+      <div class="pub-body">
+        <h3>Plug-and-Play Whole-Body Diffeomorphic Avoidance for Learning from Demonstration</h3>
+        <!-- TODO: confirm the author list -->
+        <p class="authors"><b>Manthan Goyal</b> et al.</p>
+        <p class="venue"><span class="badge prep">In preparation</span> to be submitted to IEEE Robotics and Automation Letters (RA-L)</p>
+        <p class="tldr">
+          A whole-body collision-avoidance layer that sits on top of any learned motion policy (KMP, ProMP,
+          VMP, TP-GPT). An invertible RBF diffeomorphism deforms the workspace around obstacles and carries
+          velocities, orientations and stiffness through it, running at 1 kHz on a CPU. Validated on a
+          Franka FR3 across four scenes and four policy backbones with certified clearance and sub-centimetre
+          tracking.
+        </p>
+      </div>
+    </article>
+
+    <!-- TSMOR (published) -->
+    <article class="pub">
+      <a class="pub-thumb" href="https://doi.org/10.2514/6.2023-2151" target="_blank" rel="noopener">
+        <img src="assets/img/papers/tsmor.jpg" alt="TSMOR: predicted vs. actual pressure and velocity contours around a transonic shock" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <h3>Transported Snapshot Model Order Reduction for Steady Transonic Flows Simulated on Unstructured Grids</h3>
+        <p class="authors"><b>Manthan Goyal</b>, Aniruddha Sinha</p>
+        <p class="venue"><span class="badge published">Published</span> AIAA SciTech 2023 Forum, National Harbor, MD &middot; AIAA Paper 2023-2151</p>
+        <p class="tldr">
+          Extends transported-snapshot model order reduction from Cartesian grids to curvilinear structured
+          and unstructured grids, with a sliding-boundary scheme that keeps the wall boundary condition
+          intact. Predicts shock location and strength in transonic channel flow, with bump lift and drag
+          within 2% of full CFD.
+        </p>
+        <p class="links">
+          <a href="https://doi.org/10.2514/6.2023-2151" target="_blank" rel="noopener">Paper (DOI)</a>
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ====================== RESEARCH EXPERIENCE ====================== -->
+  <section id="research">
+    <h2>Research Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Research Assistant, HIRO Lab, Indian Institute of Science, Bengaluru</h3>
+        <span class="date">Jan 2026 – present</span>
+      </div>
+      <p class="sub">Advisor: Prof. Ravi Prakash</p>
+      <ul>
+        <li><b>Task planning, grounding and online failure recovery.</b> Learning task-mode grounding from safe demonstrations (SEAL) and repairing symbolic plans in place with VLM-invented predicates and operators (SMOOTH).</li>
+        <li><b>Trajectory-preserving, whole-body collision avoidance for LfD.</b> Detouring only where a taught path is blocked (Close&amp;Safe) and a plug-and-play diffeomorphic avoidance layer for learned policies (RA-L, in preparation).</li>
+        <li>Hardware: Franka FR3 and AgileX Nero arms; ROS 2, MuJoCo, Isaac Sim, cuRobo.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Autonomous Tugger–Trailer Reversing, ATI Motors</h3>
+        <span class="date">Sep 2025 – Dec 2025</span>
+      </div>
+      <p class="sub">With Suprotim Majumdar</p>
+      <ul>
+        <li>Built a reverse-manoeuvring controller for a tugger–trailer on a figure-8 path with obstacle avoidance: Frenet-frame trajectory generation and MPC tracking with jackknife-prevention and collision constraints.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Transported Snapshot Model Order Reduction, IIT Bombay</h3>
+        <span class="date">Mar 2021 – Jul 2022</span>
+      </div>
+      <p class="sub">Advisor: Prof. Aniruddha Sinha</p>
+      <ul>
+        <li>Physics-informed, data-driven reduced-order models that predict shocks in 2D transonic flow on unstructured meshes, 15–20× faster than conventional CFD. Presented at AIAA SciTech 2023.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>CFD Analysis of Isolated Co-axial Rotors, IIT Bombay</h3>
+        <span class="date">Aug 2020 – Jul 2021</span>
+      </div>
+      <p class="sub">Advisor: Prof. Dhwanil Shukla</p>
+      <ul>
+        <li>3D turbulent RANS simulations of co-axial rotors in OpenFOAM to study thrust, torque and wake interference for yaw control of a co-axial helicopter.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================= INDUSTRY EXPERIENCE ======================= -->
+  <section id="experience">
+    <h2>Industry Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Business Analyst, American Express, Gurgaon</h3>
+        <span class="date">Aug 2022 – Jun 2025</span>
+      </div>
+      <ul>
+        <li>Built a retrieval-augmented LLM system that auto-closes routine daily alerts at a 95% confidence threshold, clearing 70% of alerts and cutting daily review from 1 hour to 15 minutes; adopted across teams.</li>
+        <li>Engineered and validated features for XGBoost credit and fraud risk models; automated data-quality controls over 700+ variables.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Software Development Intern, Altair Technologies, Bengaluru</h3>
+        <span class="date">May 2021 – Jul 2021</span>
+      </div>
+      <ul>
+        <li>Integrated the Bullet physics engine with HyperWorks for real-time collision simulation; dynamic mesh clustering cut seatbelt–dummy collision processing time by 23%.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION & HONOURS ===================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Indian Institute of Technology Bombay</h3>
+        <span class="date">2017 – 2022</span>
+      </div>
+      <p class="sub">B.Tech + M.Tech (Dual Degree), Aerospace Engineering &middot; Minor in Computer Science &middot; CGPA 9.0/10</p>
+    </div>
+
+    <h2 class="h2-sm">Honours</h2>
+    <ul class="plain">
+      <li>Department rank 5 of 65 in the Aerospace Engineering batch, IIT Bombay.</li>
+      <li>National Talent Search Examination (NTSE) Scholar, one of 1,000 selected from about 500,000 applicants.</li>
+      <li>One of 8 among 250+ new recruits to win the Launchpad project at American Express.</li>
+      <li>SOLOS (solar-panel predictive maintenance startup project): National Finals, Schneider Go Green; World Top 25, Honda YES.</li>
+    </ul>
+
+    <h2 class="h2-sm">Teaching</h2>
+    <ul class="plain">
+      <li>Teaching Assistant, Rotary Wing Dynamics and Compressible Fluid Dynamics, IIT Bombay (Jul 2021 – Jul 2022).</li>
+    </ul>
+
+    <h2 class="h2-sm">Skills</h2>
+    <ul class="plain skills">
+      <li><b>Languages &amp; ML:</b> Python, C++, SQL, PyTorch, GPyTorch</li>
+      <li><b>Robotics &amp; simulation:</b> ROS 2, MuJoCo, NVIDIA Isaac Sim, Robosuite, Gazebo, cuRobo, libfranka</li>
+      <li><b>Planning &amp; perception:</b> PDDL (Pyperplan), π0.5, GR00T N1.5, FoundationPose, Grounding DINO, SAM, GraspGen</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Manthan Goyal</span>
+    <span>Last updated: December 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
